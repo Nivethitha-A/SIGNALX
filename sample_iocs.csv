@@ -1,0 +1,4 @@
+indicator,type,threat,confidence,source
+203.0.113.10,ip,Synthetic Test Threat A,High,SIGNALX Demo
+198.51.100.25,ip,Synthetic Test Threat B,Medium,SIGNALX Demo
+192.0.2.50,ip,Synthetic Test Threat C,High,SIGNALX Demo

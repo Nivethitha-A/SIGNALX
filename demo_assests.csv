@@ -1,0 +1,5 @@
+ip,asset_name,owner,criticality,environment
+10.0.0.1,Main Production Server,IT,Critical,Production
+10.0.0.3,Database Server,IT,High,Production
+10.0.0.5,Employee Laptop,HR,Medium,Internal
+10.0.0.11,Testing Server,QA,Low,Testing

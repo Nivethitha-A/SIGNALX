@@ -1,0 +1,4 @@
+indicator,type,description
+203.0.113.10,ip,Demo suspicious indicator A
+198.51.100.25,ip,Demo suspicious indicator B
+192.0.2.50,ip,Demo suspicious indicator C
